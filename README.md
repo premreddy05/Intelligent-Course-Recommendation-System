@@ -7,7 +7,9 @@ An AI-powered system that recommends personalized courses and academic pathways 
 
 ## 🚀 Live Demo
 
-[Click here to run the project](YOUR_STREAMLIT_URL)
+
+
+[Click here to run the project](https://course-recommendercourse--epoahp.streamlit.app/)
 
 ## 🛠️ Technologies Used
 

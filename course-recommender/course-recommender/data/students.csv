@@ -1,0 +1,601 @@
+student_id,career_goal,interests,next_semester
+S0001,Data Scientist,security;management;networking;machine learning,8
+S0002,Machine Learning Engineer,cryptography;javascript;communication;security,3
+S0003,Data Engineer,sql;operating systems;python;software design,8
+S0004,Machine Learning Engineer,javascript;statistics;sql;cryptography,7
+S0005,Cybersecurity Analyst,computer architecture;calculus;optimization;linear algebra,7
+S0006,Machine Learning Engineer,systems programming;communication;statistics;search algorithms,8
+S0007,Software Engineer,javascript;management;cloud;web,4
+S0008,Software Engineer,web;networking;software design;javascript,4
+S0009,Data Engineer,communication;management;software design;discrete math,7
+S0010,Data Engineer,python;computer architecture;databases;management,6
+S0011,Data Scientist,product;data structures;software design;logic,7
+S0012,Software Engineer,communication;systems programming;python;computer architecture,3
+S0013,Machine Learning Engineer,machine learning;python;javascript;computer vision,3
+S0014,Software Engineer,management;linear algebra;security;big data,6
+S0015,Data Engineer,javascript;communication;security;cloud,4
+S0016,Data Scientist,management;computer architecture;cryptography;python,7
+S0017,Machine Learning Engineer,communication;cloud;python;management,4
+S0018,AI Researcher,python;statistics;calculus;linear algebra,5
+S0019,Software Engineer,communication;python;web;sql,7
+S0020,Data Engineer,databases;systems programming;networking;visualization,4
+S0021,AI Researcher,communication;networking;security;product,3
+S0022,Machine Learning Engineer,statistics;data structures;communication;algorithms,5
+S0023,Data Scientist,security;management;visualization;javascript,4
+S0024,Machine Learning Engineer,oop;software engineering;web;javascript,6
+S0025,Software Engineer,javascript;python;communication;management,4
+S0026,Data Scientist,python;web;communication;statistics,4
+S0027,Cybersecurity Analyst,cryptography;security;communication;systems programming,5
+S0028,Machine Learning Engineer,communication;product;economics;cloud,8
+S0029,Software Engineer,web;cloud;javascript;distributed systems,4
+S0030,Cybersecurity Analyst,computer vision;programming;discrete math;communication,3
+S0031,AI Researcher,cryptography;software design;security;javascript,3
+S0032,Software Engineer,javascript;web;management;communication,8
+S0033,Software Engineer,communication;cryptography;programming;security,3
+S0034,Cybersecurity Analyst,systems programming;cloud;operating systems;computer architecture,7
+S0035,Data Scientist,data analysis;sql;systems programming;statistics,7
+S0036,Data Engineer,management;distributed systems;economics;web,5
+S0037,Machine Learning Engineer,security;nlp;web;optimization,3
+S0038,Data Scientist,networking;logic;optimization;calculus,8
+S0039,Cybersecurity Analyst,management;logic;networking;cloud,4
+S0040,Cybersecurity Analyst,cryptography;networking;management;security,5
+S0041,Cybersecurity Analyst,javascript;statistics;software design;systems programming,6
+S0042,AI Researcher,logic;discrete math;linear algebra;management,4
+S0043,AI Researcher,networking;product;economics;cryptography,6
+S0044,Software Engineer,management;communication;data structures;networking,3
+S0045,Machine Learning Engineer,data analysis;big data;computer vision;software design,3
+S0046,Data Engineer,security;management;economics;python,5
+S0047,Data Scientist,economics;systems programming;artificial intelligence;deep learning,7
+S0048,Data Engineer,sql;cryptography;computer architecture;databases,8
+S0049,Machine Learning Engineer,data structures;nlp;javascript;software design,4
+S0050,Data Scientist,nlp;software design;calculus;logic,7
+S0051,Cybersecurity Analyst,communication;big data;databases;python,5
+S0052,Data Scientist,javascript;computer vision;web;machine learning,5
+S0053,Data Engineer,computer architecture;python;databases;javascript,8
+S0054,Machine Learning Engineer,security;management;communication;databases,7
+S0055,Machine Learning Engineer,cloud;logic;product;calculus,6
+S0056,Machine Learning Engineer,software design;economics;calculus;data structures,3
+S0057,AI Researcher,statistics;deep learning;machine learning;artificial intelligence,3
+S0058,AI Researcher,management;product;linear algebra;economics,8
+S0059,Data Scientist,communication;javascript;linear algebra;economics,5
+S0060,Machine Learning Engineer,operating systems;web;artificial intelligence;reinforcement learning,6
+S0061,AI Researcher,economics;product;discrete math;management,7
+S0062,Data Scientist,web;management;javascript;networking,8
+S0063,Machine Learning Engineer,optimization;operating systems;cloud;calculus,5
+S0064,Software Engineer,data analysis;communication;security;sql,4
+S0065,Cybersecurity Analyst,product;management;python;networking,6
+S0066,AI Researcher,communication;python;data analysis;web,4
+S0067,Cybersecurity Analyst,optimization;calculus;data structures;sql,3
+S0068,Data Scientist,data mining;cloud;visualization;databases,5
+S0069,Data Scientist,communication;web;logic;machine learning,7
+S0070,AI Researcher,visualization;networking;distributed systems;artificial intelligence,7
+S0071,Software Engineer,javascript;web;python;optimization,3
+S0072,Software Engineer,software design;software engineering;security;computer architecture,8
+S0073,Data Scientist,management;probability;oop;web,3
+S0074,Software Engineer,calculus;security;networking;visualization,6
+S0075,Cybersecurity Analyst,networking;programming;statistics;optimization,6
+S0076,Data Engineer,networking;data mining;cloud;computer vision,3
+S0077,Data Engineer,web;javascript;management;communication,4
+S0078,Cybersecurity Analyst,data analysis;systems programming;calculus;javascript,8
+S0079,Data Scientist,web;security;reinforcement learning;optimization,8
+S0080,Data Engineer,data analysis;calculus;visualization;data mining,8
+S0081,Data Scientist,systems programming;cryptography;networking;probability,6
+S0082,Data Engineer,software engineering;cloud;databases;visualization,6
+S0083,Machine Learning Engineer,machine learning;nlp;computer vision;search algorithms,3
+S0084,Software Engineer,networking;artificial intelligence;deep learning;security,5
+S0085,Machine Learning Engineer,search algorithms;optimization;calculus;machine learning,3
+S0086,Data Engineer,management;javascript;web;visualization,5
+S0087,Cybersecurity Analyst,communication;computer architecture;economics;programming,6
+S0088,Software Engineer,cloud;distributed systems;discrete math;communication,3
+S0089,Machine Learning Engineer,product;linear algebra;communication;management,7
+S0090,Machine Learning Engineer,optimization;javascript;networking;computer architecture,7
+S0091,AI Researcher,data mining;visualization;calculus;linear algebra,4
+S0092,Cybersecurity Analyst,communication;logic;networking;management,8
+S0093,Data Engineer,calculus;probability;linear algebra;systems programming,7
+S0094,Machine Learning Engineer,javascript;deep learning;computer architecture;distributed systems,7
+S0095,Cybersecurity Analyst,cryptography;computer architecture;probability;security,8
+S0096,Data Engineer,data analysis;economics;statistics;communication,6
+S0097,Data Engineer,security;deep learning;cryptography;cloud,6
+S0098,Software Engineer,javascript;statistics;calculus;operating systems,3
+S0099,Data Engineer,communication;software design;linear algebra;cryptography,7
+S0100,Data Scientist,computer architecture;data mining;databases;cloud,3
+S0101,Cybersecurity Analyst,product;programming;distributed systems;communication,3
+S0102,Data Scientist,software design;product;communication;web,5
+S0103,AI Researcher,linear algebra;web;software design;statistics,3
+S0104,Cybersecurity Analyst,security;computer architecture;cryptography;databases,3
+S0105,Cybersecurity Analyst,distributed systems;linear algebra;computer architecture;communication,7
+S0106,Data Scientist,cloud;computer architecture;web;discrete math,6
+S0107,Software Engineer,statistics;communication;web;optimization,7
+S0108,Data Scientist,web;calculus;linear algebra;systems programming,6
+S0109,Software Engineer,algorithms;data structures;web;deep learning,3
+S0110,Software Engineer,oop;software design;python;web,6
+S0111,Data Engineer,cloud;data analysis;sql;databases,7
+S0112,Machine Learning Engineer,networking;deep learning;nlp;search algorithms,7
+S0113,Data Engineer,communication;data analysis;web;javascript,5
+S0114,Data Scientist,python;computer vision;programming;web,8
+S0115,Software Engineer,management;software design;web;javascript,6
+S0116,Data Engineer,computer vision;nlp;search algorithms;web,6
+S0117,Machine Learning Engineer,statistics;machine learning;calculus;search algorithms,8
+S0118,Cybersecurity Analyst,security;probability;economics;javascript,4
+S0119,Cybersecurity Analyst,communication;computer architecture;security;statistics,8
+S0120,Software Engineer,networking;statistics;communication;economics,4
+S0121,Machine Learning Engineer,sql;artificial intelligence;data structures;management,5
+S0122,AI Researcher,visualization;management;databases;calculus,5
+S0123,AI Researcher,web;calculus;linear algebra;product,3
+S0124,Data Scientist,communication;calculus;product;data analysis,4
+S0125,AI Researcher,linear algebra;reinforcement learning;python;economics,6
+S0126,Data Engineer,python;data analysis;cloud;cryptography,8
+S0127,Software Engineer,visualization;software design;cryptography;cloud,4
+S0128,Data Engineer,networking;algorithms;javascript;linear algebra,8
+S0129,Data Scientist,databases;algorithms;cloud;nlp,6
+S0130,Cybersecurity Analyst,databases;cryptography;software design;algorithms,3
+S0131,Data Scientist,software design;communication;management;computer vision,4
+S0132,Software Engineer,management;web;javascript;calculus,3
+S0133,Data Scientist,logic;statistics;communication;cloud,8
+S0134,Machine Learning Engineer,cloud;communication;economics;systems programming,6
+S0135,Cybersecurity Analyst,operating systems;communication;security;machine learning,5
+S0136,Machine Learning Engineer,artificial intelligence;linear algebra;communication;cloud,4
+S0137,AI Researcher,security;management;javascript;web,7
+S0138,Data Scientist,statistics;optimization;computer architecture;data structures,8
+S0139,Data Scientist,management;economics;statistics;machine learning,6
+S0140,Data Scientist,statistics;data analysis;systems programming;data mining,7
+S0141,Cybersecurity Analyst,networking;optimization;web;calculus,5
+S0142,Cybersecurity Analyst,cloud;data analysis;visualization;computer architecture,3
+S0143,Software Engineer,computer architecture;networking;software engineering;algorithms,4
+S0144,Software Engineer,javascript;data structures;algorithms;software design,5
+S0145,Cybersecurity Analyst,security;communication;cryptography;javascript,4
+S0146,Cybersecurity Analyst,linear algebra;calculus;statistics;communication,3
+S0147,Cybersecurity Analyst,discrete math;software design;oop;optimization,6
+S0148,AI Researcher,management;oop;networking;economics,8
+S0149,Data Engineer,linear algebra;computer architecture;cloud;calculus,8
+S0150,Software Engineer,programming;machine learning;networking;web,4
+S0151,Software Engineer,python;networking;computer architecture;security,4
+S0152,Cybersecurity Analyst,cryptography;security;management;product,6
+S0153,AI Researcher,communication;data analysis;web;javascript,6
+S0154,Data Engineer,networking;computer architecture;cryptography;cloud,6
+S0155,Data Scientist,python;data analysis;calculus;web,8
+S0156,Software Engineer,data mining;operating systems;systems programming;networking,5
+S0157,AI Researcher,javascript;management;economics;data structures,8
+S0158,Machine Learning Engineer,web;operating systems;software engineering;communication,6
+S0159,AI Researcher,javascript;economics;big data;linear algebra,6
+S0160,Data Scientist,communication;calculus;probability;linear algebra,6
+S0161,Data Scientist,linear algebra;optimization;algorithms;logic,7
+S0162,Software Engineer,computer architecture;optimization;systems programming;javascript,4
+S0163,Data Scientist,management;statistics;computer vision;python,7
+S0164,Data Scientist,software design;python;algorithms;product,4
+S0165,Machine Learning Engineer,databases;web;communication;statistics,7
+S0166,Cybersecurity Analyst,sql;python;cryptography;javascript,6
+S0167,Data Scientist,linear algebra;optimization;cloud;distributed systems,7
+S0168,Data Engineer,visualization;optimization;management;databases,8
+S0169,Machine Learning Engineer,databases;programming;calculus;communication,8
+S0170,AI Researcher,computer architecture;deep learning;statistics;web,7
+S0171,Data Engineer,communication;computer vision;management;deep learning,6
+S0172,Cybersecurity Analyst,communication;networking;linear algebra;security,7
+S0173,Data Scientist,visualization;calculus;computer vision;linear algebra,8
+S0174,Cybersecurity Analyst,cryptography;computer architecture;data structures;security,4
+S0175,Data Scientist,product;economics;management;networking,5
+S0176,Software Engineer,oop;web;economics;data structures,4
+S0177,Machine Learning Engineer,product;python;javascript;data analysis,8
+S0178,Data Engineer,communication;networking;computer architecture;web,4
+S0179,Cybersecurity Analyst,cryptography;distributed systems;security;networking,6
+S0180,Cybersecurity Analyst,operating systems;economics;communication;calculus,3
+S0181,Machine Learning Engineer,computer architecture;data structures;oop;python,8
+S0182,Data Scientist,data analysis;visualization;python;computer architecture,4
+S0183,Software Engineer,programming;javascript;management;cloud,6
+S0184,Software Engineer,javascript;web;systems programming;networking,6
+S0185,Machine Learning Engineer,deep learning;linear algebra;operating systems;cloud,7
+S0186,Machine Learning Engineer,data analysis;networking;communication;cryptography,5
+S0187,Software Engineer,data analysis;web;sql;optimization,6
+S0188,Software Engineer,distributed systems;linear algebra;search algorithms;computer architecture,3
+S0189,Machine Learning Engineer,databases;visualization;statistics;management,4
+S0190,Software Engineer,management;economics;web;computer architecture,6
+S0191,Data Scientist,management;data analysis;linear algebra;sql,4
+S0192,Software Engineer,linear algebra;deep learning;optimization;machine learning,6
+S0193,Software Engineer,programming;web;product;management,4
+S0194,Machine Learning Engineer,artificial intelligence;databases;nlp;data analysis,6
+S0195,Software Engineer,communication;reinforcement learning;javascript;web,6
+S0196,AI Researcher,logic;cryptography;calculus;linear algebra,7
+S0197,Data Scientist,probability;communication;linear algebra;programming,3
+S0198,Cybersecurity Analyst,security;cryptography;systems programming;management,8
+S0199,Data Scientist,communication;optimization;operating systems;search algorithms,6
+S0200,Data Engineer,linear algebra;security;management;networking,5
+S0201,Data Scientist,optimization;python;computer vision;javascript,3
+S0202,AI Researcher,deep learning;python;networking;data analysis,6
+S0203,Cybersecurity Analyst,computer architecture;communication;networking;cryptography,7
+S0204,Machine Learning Engineer,computer architecture;web;statistics;linear algebra,7
+S0205,Data Scientist,security;operating systems;systems programming;communication,7
+S0206,Data Engineer,programming;deep learning;search algorithms;data mining,6
+S0207,Cybersecurity Analyst,web;nlp;python;javascript,6
+S0208,Data Engineer,algorithms;programming;software engineering;python,8
+S0209,Machine Learning Engineer,communication;probability;economics;web,8
+S0210,Data Scientist,computer architecture;deep learning;visualization;sql,7
+S0211,Data Scientist,python;calculus;javascript;statistics,5
+S0212,Cybersecurity Analyst,communication;discrete math;web;javascript,3
+S0213,Machine Learning Engineer,data structures;software design;logic;calculus,6
+S0214,Machine Learning Engineer,algorithms;computer architecture;data structures;linear algebra,5
+S0215,AI Researcher,economics;product;communication;data structures,7
+S0216,Data Scientist,big data;logic;calculus;cloud,7
+S0217,AI Researcher,artificial intelligence;nlp;communication;web,7
+S0218,Software Engineer,javascript;nlp;communication;distributed systems,5
+S0219,Software Engineer,linear algebra;cloud;security;operating systems,4
+S0220,AI Researcher,nlp;data structures;product;data analysis,8
+S0221,Data Engineer,javascript;networking;software design;computer architecture,3
+S0222,Cybersecurity Analyst,javascript;visualization;linear algebra;communication,3
+S0223,Data Engineer,cryptography;oop;visualization;web,4
+S0224,Cybersecurity Analyst,linear algebra;data structures;communication;software design,6
+S0225,Data Engineer,sql;communication;data analysis;software design,8
+S0226,AI Researcher,computer vision;nlp;communication;data structures,8
+S0227,AI Researcher,management;machine learning;economics;probability,5
+S0228,Data Scientist,probability;security;statistics;optimization,7
+S0229,Software Engineer,javascript;computer architecture;cloud;web,7
+S0230,Data Scientist,discrete math;visualization;economics;statistics,3
+S0231,Machine Learning Engineer,cryptography;product;economics;programming,8
+S0232,Software Engineer,calculus;web;javascript;nlp,6
+S0233,Data Scientist,machine learning;software design;data analysis;web,6
+S0234,Cybersecurity Analyst,cryptography;statistics;networking;security,6
+S0235,Software Engineer,javascript;communication;machine learning;management,7
+S0236,Data Scientist,distributed systems;management;product;economics,8
+S0237,Software Engineer,software design;data structures;javascript;systems programming,5
+S0238,Cybersecurity Analyst,web;javascript;linear algebra;security,4
+S0239,Cybersecurity Analyst,communication;cryptography;networking;security,4
+S0240,Cybersecurity Analyst,javascript;databases;computer architecture;operating systems,3
+S0241,Data Engineer,javascript;management;data analysis;optimization,7
+S0242,Machine Learning Engineer,networking;management;security;economics,6
+S0243,Machine Learning Engineer,optimization;linear algebra;python;networking,5
+S0244,Data Engineer,oop;cryptography;security;networking,6
+S0245,Data Engineer,software design;management;cloud;data structures,4
+S0246,Cybersecurity Analyst,linear algebra;networking;operating systems;management,3
+S0247,Machine Learning Engineer,communication;computer architecture;python;cloud,6
+S0248,Software Engineer,javascript;computer architecture;communication;networking,5
+S0249,Data Engineer,javascript;web;machine learning;operating systems,5
+S0250,Machine Learning Engineer,javascript;probability;product;linear algebra,8
+S0251,Machine Learning Engineer,data analysis;economics;cryptography;machine learning,7
+S0252,Software Engineer,javascript;communication;web;programming,3
+S0253,Cybersecurity Analyst,security;networking;linear algebra;statistics,8
+S0254,Data Scientist,calculus;linear algebra;machine learning;logic,5
+S0255,Software Engineer,security;networking;programming;optimization,4
+S0256,AI Researcher,machine learning;systems programming;linear algebra;deep learning,5
+S0257,Software Engineer,programming;javascript;management;sql,6
+S0258,Data Scientist,python;web;networking;management,8
+S0259,Data Scientist,management;big data;product;logic,5
+S0260,Machine Learning Engineer,management;search algorithms;nlp;python,3
+S0261,Data Scientist,communication;artificial intelligence;data analysis;distributed systems,7
+S0262,Data Engineer,python;visualization;management;oop,7
+S0263,Software Engineer,probability;logic;python;web,7
+S0264,Data Engineer,communication;visualization;security;cryptography,8
+S0265,Machine Learning Engineer,software engineering;communication;big data;data structures,6
+S0266,Software Engineer,algorithms;web;computer vision;python,8
+S0267,Data Scientist,python;data analysis;deep learning;reinforcement learning,4
+S0268,AI Researcher,linear algebra;data analysis;statistics;deep learning,3
+S0269,Data Scientist,data mining;logic;python;javascript,6
+S0270,Cybersecurity Analyst,computer architecture;artificial intelligence;algorithms;sql,8
+S0271,Data Engineer,management;python;linear algebra;economics,8
+S0272,Data Engineer,communication;product;visualization;software engineering,7
+S0273,Machine Learning Engineer,linear algebra;software engineering;statistics;software design,3
+S0274,Data Scientist,data analysis;communication;cloud;calculus,8
+S0275,Software Engineer,communication;web;javascript;management,4
+S0276,Machine Learning Engineer,communication;programming;discrete math;cryptography,7
+S0277,Cybersecurity Analyst,javascript;security;cryptography;statistics,7
+S0278,Machine Learning Engineer,algorithms;cryptography;linear algebra;probability,4
+S0279,Data Scientist,product;communication;artificial intelligence;machine learning,5
+S0280,Software Engineer,web;javascript;security;management,7
+S0281,AI Researcher,javascript;security;web;networking,7
+S0282,Machine Learning Engineer,programming;python;networking;data structures,7
+S0283,Machine Learning Engineer,programming;management;javascript;product,5
+S0284,AI Researcher,probability;javascript;visualization;optimization,7
+S0285,Software Engineer,networking;systems programming;data structures;cloud,3
+S0286,Cybersecurity Analyst,cryptography;computer vision;networking;linear algebra,7
+S0287,Data Scientist,big data;visualization;product;networking,4
+S0288,Data Engineer,software engineering;management;product;cloud,7
+S0289,Machine Learning Engineer,software design;deep learning;systems programming;economics,8
+S0290,Data Scientist,cryptography;networking;linear algebra;security,6
+S0291,Data Scientist,data analysis;linear algebra;security;calculus,3
+S0292,Data Engineer,python;data structures;programming;software engineering,4
+S0293,Machine Learning Engineer,calculus;linear algebra;data mining;optimization,8
+S0294,AI Researcher,databases;javascript;algorithms;data analysis,7
+S0295,Software Engineer,python;communication;programming;networking,3
+S0296,Software Engineer,product;cloud;javascript;logic,8
+S0297,AI Researcher,security;cryptography;nlp;cloud,6
+S0298,Software Engineer,web;machine learning;calculus;security,5
+S0299,Software Engineer,networking;cloud;data analysis;computer architecture,8
+S0300,Machine Learning Engineer,javascript;networking;sql;operating systems,5
+S0301,Software Engineer,data analysis;web;networking;linear algebra,6
+S0302,Data Engineer,networking;management;communication;cloud,5
+S0303,Data Engineer,cryptography;programming;cloud;software engineering,6
+S0304,Software Engineer,communication;cloud;programming;software design,5
+S0305,Software Engineer,deep learning;networking;search algorithms;data structures,6
+S0306,Machine Learning Engineer,data structures;communication;security;networking,3
+S0307,Machine Learning Engineer,networking;security;cryptography;logic,4
+S0308,Data Engineer,software engineering;data structures;programming;security,6
+S0309,Machine Learning Engineer,python;economics;product;management,5
+S0310,Cybersecurity Analyst,communication;management;web;networking,3
+S0311,Cybersecurity Analyst,web;communication;javascript;probability,6
+S0312,Data Scientist,python;probability;web;artificial intelligence,5
+S0313,AI Researcher,linear algebra;python;communication;optimization,7
+S0314,Software Engineer,web;distributed systems;javascript;data analysis,6
+S0315,Cybersecurity Analyst,security;communication;cryptography;optimization,4
+S0316,Cybersecurity Analyst,python;cryptography;distributed systems;databases,7
+S0317,Machine Learning Engineer,management;communication;data mining;data structures,6
+S0318,Data Engineer,economics;programming;web;linear algebra,3
+S0319,Machine Learning Engineer,linear algebra;logic;communication;statistics,5
+S0320,Cybersecurity Analyst,networking;systems programming;security;software design,5
+S0321,AI Researcher,data analysis;security;software design;sql,5
+S0322,Machine Learning Engineer,communication;software engineering;distributed systems;computer architecture,6
+S0323,Cybersecurity Analyst,web;networking;computer architecture;security,6
+S0324,AI Researcher,economics;search algorithms;distributed systems;python,7
+S0325,Data Engineer,networking;product;economics;management,8
+S0326,Software Engineer,communication;security;management;software design,6
+S0327,Software Engineer,economics;operating systems;javascript;management,4
+S0328,Machine Learning Engineer,deep learning;javascript;economics;web,3
+S0329,Software Engineer,web;javascript;oop;optimization,6
+S0330,Machine Learning Engineer,programming;software design;systems programming;security,7
+S0331,Data Engineer,python;operating systems;web;reinforcement learning,6
+S0332,Software Engineer,web;javascript;probability;software engineering,8
+S0333,Software Engineer,linear algebra;javascript;systems programming;security,5
+S0334,Software Engineer,computer vision;data analysis;communication;statistics,3
+S0335,Machine Learning Engineer,javascript;machine learning;logic;networking,3
+S0336,Data Engineer,cloud;web;communication;logic,7
+S0337,Cybersecurity Analyst,javascript;management;security;economics,5
+S0338,Machine Learning Engineer,machine learning;communication;economics;web,4
+S0339,Data Scientist,discrete math;python;linear algebra;security,6
+S0340,Cybersecurity Analyst,communication;data analysis;operating systems;data mining,4
+S0341,Cybersecurity Analyst,communication;security;networking;cryptography,8
+S0342,Software Engineer,javascript;networking;security;statistics,8
+S0343,Machine Learning Engineer,data structures;management;python;oop,5
+S0344,Machine Learning Engineer,operating systems;software design;machine learning;computer architecture,7
+S0345,Cybersecurity Analyst,calculus;communication;machine learning;computer architecture,6
+S0346,Cybersecurity Analyst,logic;product;calculus;economics,6
+S0347,Cybersecurity Analyst,programming;cryptography;security;communication,7
+S0348,Software Engineer,web;operating systems;javascript;cloud,7
+S0349,Data Engineer,management;machine learning;networking;optimization,8
+S0350,Data Scientist,reinforcement learning;machine learning;linear algebra;operating systems,8
+S0351,Machine Learning Engineer,operating systems;artificial intelligence;sql;nlp,5
+S0352,Cybersecurity Analyst,security;management;economics;communication,5
+S0353,Machine Learning Engineer,management;web;search algorithms;python,7
+S0354,Data Scientist,linear algebra;web;economics;optimization,8
+S0355,Data Engineer,operating systems;economics;management;computer architecture,5
+S0356,Cybersecurity Analyst,reinforcement learning;statistics;security;software design,5
+S0357,Data Engineer,distributed systems;databases;computer architecture;calculus,4
+S0358,Data Scientist,oop;cryptography;security;optimization,7
+S0359,Machine Learning Engineer,artificial intelligence;deep learning;machine learning;networking,3
+S0360,Cybersecurity Analyst,data analysis;security;networking;computer architecture,4
+S0361,Machine Learning Engineer,machine learning;linear algebra;algorithms;logic,8
+S0362,Software Engineer,web;communication;economics;databases,6
+S0363,Cybersecurity Analyst,visualization;big data;calculus;oop,8
+S0364,AI Researcher,management;programming;cryptography;data structures,3
+S0365,Data Scientist,programming;statistics;oop;machine learning,7
+S0366,Cybersecurity Analyst,python;management;nlp;search algorithms,7
+S0367,Software Engineer,computer architecture;data mining;python;management,6
+S0368,Cybersecurity Analyst,networking;cloud;computer architecture;communication,6
+S0369,Data Engineer,management;distributed systems;visualization;data structures,8
+S0370,Data Scientist,python;operating systems;economics;product,3
+S0371,Software Engineer,systems programming;javascript;data mining;web,8
+S0372,Machine Learning Engineer,management;data analysis;product;python,6
+S0373,Software Engineer,communication;web;product;javascript,3
+S0374,Machine Learning Engineer,software design;management;programming;big data,7
+S0375,Machine Learning Engineer,statistics;nlp;javascript;python,3
+S0376,Data Scientist,javascript;probability;communication;product,4
+S0377,Cybersecurity Analyst,reinforcement learning;programming;communication;networking,4
+S0378,Cybersecurity Analyst,machine learning;deep learning;python;javascript,7
+S0379,Data Scientist,javascript;cloud;management;product,6
+S0380,Data Engineer,data structures;oop;software design;software engineering,5
+S0381,Machine Learning Engineer,data structures;deep learning;web;programming,3
+S0382,Cybersecurity Analyst,security;communication;networking;software design,8
+S0383,Software Engineer,oop;data structures;python;javascript,8
+S0384,Cybersecurity Analyst,security;communication;calculus;linear algebra,6
+S0385,Software Engineer,databases;security;sql;computer architecture,6
+S0386,Data Scientist,management;reinforcement learning;artificial intelligence;optimization,6
+S0387,Software Engineer,communication;nlp;web;computer architecture,7
+S0388,AI Researcher,security;communication;cloud;networking,7
+S0389,Data Scientist,networking;python;artificial intelligence;distributed systems,8
+S0390,Machine Learning Engineer,web;communication;economics;machine learning,5
+S0391,Data Engineer,distributed systems;management;networking;product,5
+S0392,Cybersecurity Analyst,cloud;python;databases;big data,7
+S0393,Cybersecurity Analyst,nlp;communication;machine learning;linear algebra,7
+S0394,Data Scientist,communication;linear algebra;big data;security,4
+S0395,AI Researcher,communication;linear algebra;discrete math;javascript,4
+S0396,Cybersecurity Analyst,product;security;data structures;management,7
+S0397,Machine Learning Engineer,distributed systems;economics;discrete math;linear algebra,5
+S0398,Machine Learning Engineer,reinforcement learning;communication;logic;python,7
+S0399,Software Engineer,software design;python;statistics;algorithms,3
+S0400,Software Engineer,communication;programming;web;security,7
+S0401,Data Scientist,communication;big data;security;linear algebra,5
+S0402,Data Scientist,machine learning;economics;programming;javascript,5
+S0403,Software Engineer,communication;web;javascript;security,4
+S0404,Software Engineer,cryptography;databases;networking;product,4
+S0405,Data Scientist,software engineering;cloud;programming;linear algebra,6
+S0406,Machine Learning Engineer,optimization;programming;web;data structures,3
+S0407,Cybersecurity Analyst,logic;systems programming;security;operating systems,7
+S0408,Software Engineer,javascript;optimization;management;communication,3
+S0409,Cybersecurity Analyst,networking;economics;management;distributed systems,4
+S0410,AI Researcher,nlp;optimization;calculus;deep learning,7
+S0411,Data Scientist,software design;product;web;python,4
+S0412,AI Researcher,calculus;statistics;web;security,5
+S0413,Data Engineer,communication;software design;computer architecture;programming,6
+S0414,Data Scientist,javascript;linear algebra;probability;web,7
+S0415,Cybersecurity Analyst,statistics;communication;networking;probability,5
+S0416,Data Engineer,programming;visualization;data structures;oop,8
+S0417,Cybersecurity Analyst,distributed systems;networking;computer architecture;artificial intelligence,6
+S0418,Data Scientist,logic;linear algebra;databases;management,5
+S0419,Cybersecurity Analyst,networking;software engineering;computer architecture;security,8
+S0420,Data Scientist,data analysis;communication;javascript;software design,8
+S0421,Cybersecurity Analyst,machine learning;management;computer architecture;economics,7
+S0422,Data Engineer,software engineering;networking;oop;data structures,6
+S0423,Data Engineer,machine learning;statistics;web;visualization,6
+S0424,Data Scientist,communication;economics;data analysis;cryptography,7
+S0425,Data Scientist,communication;javascript;cryptography;networking,6
+S0426,Software Engineer,networking;web;deep learning;search algorithms,8
+S0427,Data Engineer,communication;data mining;databases;security,3
+S0428,Data Scientist,python;computer architecture;machine learning;big data,5
+S0429,Data Engineer,economics;product;search algorithms;systems programming,4
+S0430,Software Engineer,python;communication;management;javascript,3
+S0431,Data Engineer,big data;operating systems;cryptography;python,8
+S0432,Data Engineer,sql;python;machine learning;statistics,3
+S0433,Cybersecurity Analyst,distributed systems;systems programming;networking;statistics,8
+S0434,Data Engineer,communication;databases;computer architecture;web,7
+S0435,Data Scientist,linear algebra;calculus;nlp;communication,3
+S0436,Cybersecurity Analyst,data analysis;security;python;sql,3
+S0437,Machine Learning Engineer,distributed systems;management;optimization;programming,8
+S0438,AI Researcher,nlp;deep learning;statistics;web,7
+S0439,Software Engineer,networking;javascript;web;security,7
+S0440,AI Researcher,artificial intelligence;management;computer vision;product,4
+S0441,Software Engineer,communication;cryptography;security;networking,7
+S0442,Machine Learning Engineer,calculus;probability;software design;nlp,5
+S0443,Software Engineer,security;cryptography;linear algebra;networking,6
+S0444,Cybersecurity Analyst,web;reinforcement learning;cloud;computer architecture,6
+S0445,Data Engineer,management;javascript;networking;product,4
+S0446,Software Engineer,management;cloud;linear algebra;economics,7
+S0447,Software Engineer,management;software engineering;data structures;python,5
+S0448,Cybersecurity Analyst,software design;management;data structures;economics,8
+S0449,Data Engineer,data analysis;javascript;python;probability,8
+S0450,Data Engineer,javascript;distributed systems;python;data mining,8
+S0451,Data Scientist,web;data analysis;data mining;communication,7
+S0452,Machine Learning Engineer,python;web;statistics;management,4
+S0453,Machine Learning Engineer,communication;reinforcement learning;data mining;management,5
+S0454,Cybersecurity Analyst,cryptography;javascript;communication;networking,6
+S0455,Data Engineer,cryptography;communication;economics;product,7
+S0456,Software Engineer,linear algebra;databases;logic;probability,5
+S0457,Data Engineer,communication;statistics;python;databases,8
+S0458,Cybersecurity Analyst,systems programming;discrete math;visualization;linear algebra,8
+S0459,AI Researcher,linear algebra;distributed systems;statistics;operating systems,4
+S0460,Software Engineer,web;cloud;operating systems;communication,5
+S0461,AI Researcher,management;operating systems;software design;product,7
+S0462,Data Engineer,networking;cryptography;distributed systems;management,7
+S0463,Data Scientist,linear algebra;software design;discrete math;web,7
+S0464,AI Researcher,oop;communication;python;economics,4
+S0465,Software Engineer,logic;javascript;cryptography;web,6
+S0466,Cybersecurity Analyst,networking;economics;management;security,3
+S0467,Cybersecurity Analyst,networking;optimization;probability;operating systems,3
+S0468,Software Engineer,web;communication;management;product,6
+S0469,Data Engineer,systems programming;computer architecture;visualization;data structures,5
+S0470,Software Engineer,management;product;software engineering;cryptography,3
+S0471,AI Researcher,reinforcement learning;nlp;computer vision;product,5
+S0472,Data Scientist,python;javascript;machine learning;cloud,8
+S0473,Software Engineer,product;deep learning;web;statistics,6
+S0474,Software Engineer,data analysis;javascript;programming;computer architecture,7
+S0475,Cybersecurity Analyst,visualization;networking;communication;systems programming,7
+S0476,Machine Learning Engineer,communication;cryptography;security;computer architecture,6
+S0477,Cybersecurity Analyst,management;product;cryptography;security,8
+S0478,Software Engineer,communication;probability;networking;economics,6
+S0479,Machine Learning Engineer,cloud;programming;linear algebra;databases,8
+S0480,Cybersecurity Analyst,management;economics;networking;computer vision,5
+S0481,Data Engineer,probability;web;data analysis;management,7
+S0482,Data Engineer,software engineering;databases;management;cryptography,4
+S0483,AI Researcher,operating systems;communication;optimization;economics,4
+S0484,Cybersecurity Analyst,javascript;reinforcement learning;linear algebra;statistics,6
+S0485,Cybersecurity Analyst,statistics;optimization;probability;operating systems,5
+S0486,Cybersecurity Analyst,communication;cryptography;linear algebra;economics,3
+S0487,Data Engineer,data structures;linear algebra;programming;software design,7
+S0488,Data Scientist,logic;probability;linear algebra;calculus,8
+S0489,AI Researcher,product;search algorithms;distributed systems;security,3
+S0490,Software Engineer,web;data analysis;networking;javascript,3
+S0491,Data Engineer,javascript;python;nlp;communication,3
+S0492,Software Engineer,javascript;web;cloud;distributed systems,8
+S0493,Machine Learning Engineer,calculus;data analysis;algorithms;logic,4
+S0494,Cybersecurity Analyst,security;networking;systems programming;computer architecture,6
+S0495,Data Scientist,reinforcement learning;cloud;cryptography;networking,5
+S0496,Machine Learning Engineer,programming;software design;javascript;networking,8
+S0497,Data Scientist,machine learning;distributed systems;python;databases,4
+S0498,Data Scientist,product;economics;management;security,5
+S0499,Data Scientist,linear algebra;discrete math;javascript;communication,7
+S0500,Cybersecurity Analyst,communication;operating systems;management;networking,6
+S0501,Data Scientist,javascript;networking;optimization;search algorithms,7
+S0502,Software Engineer,oop;javascript;management;software design,5
+S0503,Software Engineer,computer architecture;oop;search algorithms;management,5
+S0504,Software Engineer,python;deep learning;databases;web,6
+S0505,Machine Learning Engineer,web;reinforcement learning;management;javascript,6
+S0506,Data Engineer,data analysis;python;deep learning;computer architecture,5
+S0507,Data Scientist,economics;product;statistics;linear algebra,7
+S0508,Cybersecurity Analyst,systems programming;management;javascript;economics,5
+S0509,Data Scientist,big data;communication;python;databases,7
+S0510,Data Engineer,communication;databases;security;algorithms,7
+S0511,Cybersecurity Analyst,security;statistics;machine learning;visualization,7
+S0512,Software Engineer,big data;javascript;networking;computer architecture,4
+S0513,Cybersecurity Analyst,cryptography;networking;systems programming;web,4
+S0514,Cybersecurity Analyst,management;networking;security;web,7
+S0515,Cybersecurity Analyst,security;management;communication;product,5
+S0516,Data Engineer,web;cryptography;javascript;networking,5
+S0517,Machine Learning Engineer,cloud;communication;data analysis;logic,8
+S0518,Data Scientist,javascript;statistics;management;databases,7
+S0519,Machine Learning Engineer,javascript;optimization;artificial intelligence;networking,5
+S0520,Cybersecurity Analyst,visualization;security;management;product,8
+S0521,Data Scientist,logic;management;data analysis;big data,3
+S0522,Cybersecurity Analyst,linear algebra;security;data analysis;cryptography,7
+S0523,Machine Learning Engineer,networking;data structures;web;artificial intelligence,5
+S0524,Software Engineer,software design;communication;management;big data,4
+S0525,Software Engineer,systems programming;machine learning;databases;distributed systems,7
+S0526,Cybersecurity Analyst,linear algebra;deep learning;python;networking,4
+S0527,Data Scientist,networking;communication;cryptography;economics,4
+S0528,Machine Learning Engineer,data analysis;oop;statistics;databases,4
+S0529,AI Researcher,statistics;discrete math;databases;probability,7
+S0530,Data Engineer,computer architecture;cloud;networking;data analysis,6
+S0531,Cybersecurity Analyst,communication;cryptography;linear algebra;javascript,5
+S0532,Machine Learning Engineer,discrete math;linear algebra;optimization;management,5
+S0533,Data Engineer,algorithms;python;communication;computer architecture,3
+S0534,Data Engineer,databases;sql;distributed systems;computer architecture,6
+S0535,AI Researcher,computer architecture;product;linear algebra;management,5
+S0536,Data Scientist,reinforcement learning;visualization;calculus;logic,3
+S0537,Cybersecurity Analyst,product;optimization;calculus;artificial intelligence,3
+S0538,AI Researcher,web;statistics;management;optimization,8
+S0539,Data Scientist,visualization;data analysis;reinforcement learning;big data,6
+S0540,Software Engineer,networking;operating systems;javascript;web,7
+S0541,Cybersecurity Analyst,cryptography;security;logic;linear algebra,3
+S0542,Machine Learning Engineer,computer architecture;operating systems;probability;cloud,7
+S0543,AI Researcher,cloud;security;communication;data mining,6
+S0544,Data Engineer,systems programming;calculus;javascript;artificial intelligence,7
+S0545,Cybersecurity Analyst,programming;data analysis;networking;web,5
+S0546,Data Engineer,javascript;networking;cloud;logic,3
+S0547,Data Engineer,networking;management;distributed systems;communication,5
+S0548,Machine Learning Engineer,optimization;machine learning;probability;search algorithms,4
+S0549,Data Engineer,web;networking;databases;visualization,6
+S0550,Cybersecurity Analyst,data structures;security;javascript;calculus,7
+S0551,AI Researcher,software design;cryptography;reinforcement learning;computer vision,7
+S0552,Cybersecurity Analyst,data mining;systems programming;product;statistics,5
+S0553,Machine Learning Engineer,economics;web;javascript;data structures,3
+S0554,Data Engineer,web;data analysis;software design;sql,3
+S0555,Machine Learning Engineer,python;visualization;management;cloud,3
+S0556,Data Engineer,security;management;software design;communication,8
+S0557,Machine Learning Engineer,javascript;management;communication;computer architecture,4
+S0558,Machine Learning Engineer,economics;data analysis;security;computer vision,4
+S0559,Software Engineer,management;javascript;web;economics,5
+S0560,Data Engineer,algorithms;data structures;security;economics,8
+S0561,Data Scientist,software design;javascript;communication;data structures,5
+S0562,Software Engineer,machine learning;communication;distributed systems;cloud,5
+S0563,AI Researcher,networking;statistics;deep learning;machine learning,3
+S0564,Machine Learning Engineer,communication;cryptography;optimization;security,8
+S0565,Cybersecurity Analyst,security;communication;javascript;product,8
+S0566,Software Engineer,security;linear algebra;artificial intelligence;management,5
+S0567,Cybersecurity Analyst,economics;product;management;networking,5
+S0568,Data Engineer,data analysis;calculus;management;communication,7
+S0569,Cybersecurity Analyst,networking;linear algebra;web;distributed systems,3
+S0570,Cybersecurity Analyst,communication;networking;artificial intelligence;machine learning,4
+S0571,Data Scientist,statistics;communication;search algorithms;databases,3
+S0572,Cybersecurity Analyst,calculus;security;management;economics,8
+S0573,AI Researcher,machine learning;web;sql;computer vision,5
+S0574,Cybersecurity Analyst,networking;cryptography;search algorithms;security,3
+S0575,Data Engineer,programming;networking;sql;data analysis,5
+S0576,Cybersecurity Analyst,visualization;big data;systems programming;computer architecture,8
+S0577,Cybersecurity Analyst,security;optimization;networking;javascript,4
+S0578,Software Engineer,probability;data structures;cloud;optimization,7
+S0579,AI Researcher,javascript;machine learning;web;data structures,8
+S0580,Machine Learning Engineer,python;optimization;security;linear algebra,7
+S0581,Cybersecurity Analyst,networking;security;data structures;visualization,3
+S0582,Machine Learning Engineer,web;javascript;product;economics,5
+S0583,Machine Learning Engineer,communication;management;computer vision;security,4
+S0584,Software Engineer,programming;linear algebra;python;machine learning,8
+S0585,Data Engineer,communication;algorithms;deep learning;distributed systems,3
+S0586,Data Scientist,product;web;computer vision;linear algebra,3
+S0587,Software Engineer,software engineering;nlp;data structures;cloud,3
+S0588,Cybersecurity Analyst,communication;security;web;linear algebra,4
+S0589,Data Engineer,web;communication;data analysis;javascript,8
+S0590,Machine Learning Engineer,computer architecture;web;operating systems;javascript,7
+S0591,Cybersecurity Analyst,data structures;management;product;economics,4
+S0592,AI Researcher,linear algebra;management;product;python,4
+S0593,Software Engineer,management;javascript;product;web,5
+S0594,Software Engineer,programming;algorithms;networking;distributed systems,8
+S0595,AI Researcher,economics;operating systems;communication;statistics,6
+S0596,Cybersecurity Analyst,visualization;security;javascript;networking,3
+S0597,Data Scientist,security;communication;visualization;data analysis,8
+S0598,Software Engineer,networking;operating systems;software design;data analysis,3
+S0599,Cybersecurity Analyst,sql;statistics;data analysis;software design,7
+S0600,Software Engineer,cryptography;javascript;web;communication,3

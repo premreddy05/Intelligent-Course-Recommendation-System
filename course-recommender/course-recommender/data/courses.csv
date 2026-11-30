@@ -1,0 +1,32 @@
+course_id,name,credits,level,domain,skills,offered,prereq_text
+MA101,Calculus I,4,1,Math,calculus,Both,None
+MA102,Linear Algebra,4,1,Math,linear algebra,Both,None
+CS101,Introduction to Programming,4,1,Programming,programming;python,Both,None
+CS102,Discrete Mathematics,3,1,Math,discrete math;logic,Both,None
+HU101,Communication Skills,2,1,Communication,communication,Both,None
+MA201,Probability and Statistics,4,2,Math,statistics;probability,Fall,MA101
+CS201,Data Structures,4,2,Programming,data structures;programming,Both,CS101
+CS202,Object Oriented Programming,3,2,Programming,oop;software design,Spring,CS101
+CS210,Database Systems,4,2,Data,databases;sql,Fall,CS201
+CS220,Computer Organization,3,2,Systems,computer architecture,Spring,CS101
+DS201,Python for Data Science,3,2,Data,python;data analysis,Both,CS101
+EC201,Engineering Economics,3,2,Management,economics;management,Both,MA101
+CS230,Algorithms,4,3,Programming,algorithms;data structures,Fall,CS201 AND CS102
+CS301,Operating Systems,4,3,Systems,operating systems;systems programming,Fall,CS201 AND CS220
+CS310,Computer Networks,3,3,Systems,networking,Spring,CS220
+CS320,Web Development,3,3,Web,web;javascript,Spring,(CS201 OR CS202)
+CS330,Software Engineering,3,3,Programming,software engineering;software design,Fall,CS202 AND CS210
+DS301,Data Mining,3,3,Data,data mining;data analysis;statistics,Spring,DS201 AND MA201
+DS302,Data Visualization,3,3,Data,visualization;data analysis,Fall,DS201
+AI301,Machine Learning,4,3,AI,machine learning;python;statistics,Fall,MA102 AND MA201 AND (CS201 OR DS201)
+AI302,Artificial Intelligence,3,3,AI,artificial intelligence;search algorithms,Spring,CS230 AND MA201
+MA301,Optimization Methods,3,3,Math,optimization;linear algebra,Spring,MA102 AND MA201
+CY301,Cryptography,3,3,Security,cryptography;security,Spring,CS102 AND CS310
+MG301,Product Management,3,3,Management,management;product,Spring,EC201
+AI401,Deep Learning,4,4,AI,deep learning;machine learning;python,Spring,AI301 AND (MA301 OR CS230)
+AI402,Natural Language Processing,3,4,AI,nlp;machine learning,Fall,AI301
+AI403,Computer Vision,3,4,AI,computer vision;deep learning,Both,AI301
+AI404,Reinforcement Learning,3,4,AI,reinforcement learning;optimization,Fall,AI301 AND AI302
+DS401,Big Data Analytics,4,4,Data,big data;databases;cloud,Fall,CS210 AND DS301
+SE401,Cloud Computing,3,4,Systems,cloud;distributed systems,Fall,(CS301 OR CS310)
+CY401,Network Security,3,4,Security,security;networking,Fall,CY301
